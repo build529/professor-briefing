@@ -11,15 +11,15 @@ window.ANALYTICS = {
   unit: 'users / day',
   dailyUsers: [],
       weeklyAverages: [
-      { label: 'Week 07', dates: '10.12–10.16', average: 331 },
-      { label: 'Week 08', dates: '10.19–10.23', average: 340 },
-      { label: 'Week 09', dates: '10.26–10.30', average: 381 }, 
-      { label: 'Week 10', dates: '11.02–11.06', average: 396 },
-      { label: 'Week 11', dates: '11.09–11.13', average: 407 }
+      { label: 'Week 11', dates: '11.09–11.13', average: 407},
+      { label: 'Week 12', dates: '11.16–11.20', average: 307 },
+      { label: 'Week 13', dates: '11.23–11.27', average: 346}, 
+      { label: 'Week 14', dates: '11.30–12.04', average: 395},
+      { label: 'Week 15', dates: '12.07–12.11', average: 433}
     ],
   historicalSnapshot: {
-    value: 426,
-    label: 'Dashboard “Total users” on 10 Nov 2026',
+    value: 433,
+    label: 'Average Daily Users',
     source: 'Google Analytics'
   }
 };
